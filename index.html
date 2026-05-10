@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jupiter Token Radar</title>
+  <meta name="description" content="A small Jupiter Developer Platform experiment for token search, route sanity checks, and tradability notes." />
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">Jupiter Developer Platform experiment</div>
+      <h1>Token Radar for Solana traders who want a fast sanity check.</h1>
+      <p>
+        Search any token, inspect Jupiter token metadata, pull live price data, and run a small quote-to-USDC check.
+        It is not trading advice. It is the checklist I wanted while testing Jupiter APIs under a deadline.
+      </p>
+    </section>
+
+    <section class="panel controls" aria-label="Token search">
+      <label for="query">Token symbol, name, or mint</label>
+      <div class="search-row">
+        <input id="query" value="SOL" placeholder="Try SOL, JUP, WIF, or a mint address" autocomplete="off" />
+        <button id="searchBtn">Scan</button>
+      </div>
+      <p class="hint">Uses Jupiter Tokens V2, Price V3, and Swap quote endpoints. Public lite endpoints, no API key required.</p>
+    </section>
+
+    <section id="status" class="status" role="status" aria-live="polite">Ready.</section>
+
+    <section id="results" class="grid" aria-label="Scan results"></section>
+
+    <section class="panel notes">
+      <h2>What the score means</h2>
+      <ul>
+        <li><strong>Liquid:</strong> Jupiter reports meaningful liquidity and can produce a quote path.</li>
+        <li><strong>Watch:</strong> metadata exists, but liquidity, holders, or quote behavior deserves caution.</li>
+        <li><strong>Thin:</strong> route failed, liquidity is tiny, or the token looks hard to trade safely.</li>
+      </ul>
+    </section>
+  </main>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "jupiter-token-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/smoke.mjs",
+    "serve": "python3 -m http.server 4173"
+  },
+  "keywords": ["jupiter", "solana", "token-analysis", "developer-platform"],
+  "license": "MIT"
+}
