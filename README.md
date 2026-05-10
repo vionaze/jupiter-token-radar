@@ -9,7 +9,7 @@ The app gives a quick sanity check for Solana tokens:
 - run a quote-to-USDC check through the Swap quote endpoint
 - label the token as `Liquid`, `Watch`, or `Thin` based on liquidity, holder count, and route availability
 
-Live app: GitHub Pages URL after deployment.
+Live app: https://vionaze.github.io/jupiter-token-radar/
 
 ## Why this exists
 
